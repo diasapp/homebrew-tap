@@ -1,9 +1,9 @@
 # Points the formula at the latest dias-cli release: every six hours, or at once when started by
-# hand (`gh workflow run update.yml --repo julianbialowas/homebrew-tap`). It installs and tests
+# hand (`gh workflow run update.yml --repo diasapp/homebrew-tap`). It installs and tests
 # the new formula on a Mac before it commits.
 #
 # GitHub turns the schedule off after 60 days without a commit here. To turn it on again:
-# `gh workflow enable update.yml --repo julianbialowas/homebrew-tap`.
+# `gh workflow enable update.yml --repo diasapp/homebrew-tap`.
 name: Update
 
 on:
@@ -30,13 +30,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          latest=$(gh release list --repo julianbialowas/dias-cli --exclude-drafts --exclude-pre-releases \
+          latest=$(gh release list --repo diasapp/dias-cli --exclude-drafts --exclude-pre-releases \
             --json tagName,isLatest --jq '.[] | select(.isLatest) | .tagName')
           if [ -z "$latest" ]; then
             echo "dias-cli has no release yet"
             exit 0
           fi
-          gh release download "$latest" --repo julianbialowas/dias-cli --pattern checksums.txt --dir "$RUNNER_TEMP"
+          gh release download "$latest" --repo diasapp/dias-cli --pattern checksums.txt --dir "$RUNNER_TEMP"
           version=$(.github/scripts/update-formula.sh "$RUNNER_TEMP/checksums.txt")
           echo "version=$version" >> "$GITHUB_OUTPUT"
           if git diff --quiet; then changed=false; else changed=true; fi
@@ -44,14 +44,14 @@ jobs:
       - name: Test the new formula
         if: steps.formula.outputs.changed == 'true'
         run: |
-          tap="$(brew --repository)/Library/Taps/julianbialowas/homebrew-tap"
+          tap="$(brew --repository)/Library/Taps/diasapp/homebrew-tap"
           mkdir -p "$(dirname "$tap")"
           cp -R "$GITHUB_WORKSPACE" "$tap"
-          brew trust --formula julianbialowas/tap/dias
-          brew style julianbialowas/tap
-          brew audit --strict --formula julianbialowas/tap/dias
-          brew install julianbialowas/tap/dias
-          brew test julianbialowas/tap/dias
+          brew trust --formula diasapp/tap/dias
+          brew style diasapp/tap
+          brew audit --strict --formula diasapp/tap/dias
+          brew install diasapp/tap/dias
+          brew test diasapp/tap/dias
       - name: Commit it
         if: steps.formula.outputs.changed == 'true'
         env:
