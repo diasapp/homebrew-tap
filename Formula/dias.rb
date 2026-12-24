@@ -11,23 +11,23 @@ class Dias < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.0/dias-0.2.0-darwin-arm64.tar.gz"
-      sha256 "727f4398bf6fbe1ceb8d35543cd940522e129a0483fea00833f3b15d3cd26b42"
+      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.1/dias-0.2.1-darwin-arm64.tar.gz"
+      sha256 "2b49bb057966542251bd8a20836cfc1c2d07968ae65ad04cfe9c86230c7da75d"
     end
     on_intel do
-      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.0/dias-0.2.0-darwin-x64.tar.gz"
-      sha256 "54835ede29f4a599a4a92d74d90a3c9f3762ecbad694f082e1863931aac2d81f"
+      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.1/dias-0.2.1-darwin-x64.tar.gz"
+      sha256 "6ed87d54a96636395414b54bcfca61943ee7656eb9b5c4a6fc53b7283c9e6854"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.0/dias-0.2.0-linux-arm64.tar.gz"
-      sha256 "ea69cfcbb43a9ff807d6df66c4f96352f0c536f0fcbd6f1326a4af97ec222043"
+      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.1/dias-0.2.1-linux-arm64.tar.gz"
+      sha256 "eb82847ff24f15c112ff7e6b166a168e801b4b8b6004ed485264ac3d491a1cd3"
     end
     on_intel do
-      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.0/dias-0.2.0-linux-x64.tar.gz"
-      sha256 "d089e6089089a7177d9d82d5ebc7e72d74f6f07e92a8ffeb3ccb4c570d8937e0"
+      url "https://github.com/julianbialowas/dias-cli/releases/download/v0.2.1/dias-0.2.1-linux-x64.tar.gz"
+      sha256 "27a197c2082b79e54a53c17d8dfa342eca43cf0a61da8b15d1e6c5cd962ef0c6"
     end
   end
 
