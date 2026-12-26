@@ -11,23 +11,23 @@ class Dias < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.3/dias-0.2.3-darwin-arm64.tar.gz"
-      sha256 "ab308a77f59f5f3b6917021d38935947c3896efba0526c63134a1778037ff1ae"
+      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.4/dias-0.2.4-darwin-arm64.tar.gz"
+      sha256 "8377468f3b3027c39c30c54ca2c7a9b055157febae4447ef5dd5105bf43420d4"
     end
     on_intel do
-      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.3/dias-0.2.3-darwin-x64.tar.gz"
-      sha256 "1415f96a3aef0c9e263cd539250f3cd60f935ecd7e55ae0565b079a39c055b0d"
+      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.4/dias-0.2.4-darwin-x64.tar.gz"
+      sha256 "c9159ef09ee11bd7918b5bf8fe992a72e9457c48c13539549e20045f1980f0b2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.3/dias-0.2.3-linux-arm64.tar.gz"
-      sha256 "e17809d1f9589ec5cb3d8efd13500f8026f107ebbfd69b9997026b3d6bb9b8a3"
+      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.4/dias-0.2.4-linux-arm64.tar.gz"
+      sha256 "5f7f437fe37026324e6f6ec43976010f5c60ec1390d4f573eabeb9a9b88dd849"
     end
     on_intel do
-      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.3/dias-0.2.3-linux-x64.tar.gz"
-      sha256 "98903b0e6f9f9a7b5dc11990cbd64859464272c10ea2d433e39921bf4d42584b"
+      url "https://github.com/diasapp/dias-cli/releases/download/v0.2.4/dias-0.2.4-linux-x64.tar.gz"
+      sha256 "867ee005279c77cd66fbae64a015097ecc9809d5b573defa7a3742e59408c140"
     end
   end
 
